@@ -1,0 +1,6 @@
+{
+  "name": "The Irish Cafe — KK Nagar, Madurai",
+  "description": "Cozy modern Irish artisan café in KK Nagar, Madurai serving wood-fired 12\" pizzas, handmade burgers, hearty steaks, pastas, and Irish coffee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
